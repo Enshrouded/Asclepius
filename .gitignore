@@ -44,11 +44,27 @@ desktop.ini
 # =============================================
 node_modules/
 dist/
-.env.local
-
-# Local editor settings and generated analysis
 .claude/
 .vscode/
 graphify-out/
-*.apk
+
+# Keep local configuration and signing credentials out of version control
+local.properties.*
+!local.properties.example
+**/secrets.properties
+**/key.properties
+**/keystore.properties
+*.pem
+*.key
+*.p12
+*.pfx
+service-account*.json
+*firebase-adminsdk*.json
+*.log
+*.hprof
+*.db
+*.db-shm
+*.db-wal
+*.apks
 *.aab
+*.apk

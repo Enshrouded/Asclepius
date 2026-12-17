@@ -1,0 +1,4 @@
+# Add this setting to your own local.properties, keeping the existing SDK path.
+# Optional, for private development only. Do not distribute configured builds.
+nvidia.api.key=
+
