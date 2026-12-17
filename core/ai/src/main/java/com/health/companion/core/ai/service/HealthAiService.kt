@@ -166,7 +166,7 @@ class MedicalKnowledgeBase @Inject constructor() {
 
         val activityLine = when {
             activity == null -> "Activity context is missing."
-            activity.value < 40f -> "Movement has been fairly light, so even a short walk could help."
+            activity.value < 40f -> "Movement has been fairly light, so even a short walk could help." 
             else -> "Activity levels are giving you some metabolic support already."
         }
 
